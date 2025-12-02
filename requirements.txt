@@ -1,0 +1,7 @@
+streamlit
+pandas
+plotly
+flask
+requests
+hdfs
+pyspark
